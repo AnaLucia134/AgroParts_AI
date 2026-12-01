@@ -1,0 +1,13 @@
+AGROPARTS AI — DEMOSTRACIÓN ACADÉMICA
+1. Extrae el ZIP completo.
+2. Abre index.html con Chrome o Edge. No requiere instalaciones.
+3. Pulsa Iniciar demostración > Usar imagen de ejemplo > Ejecutar simulación.
+4. Confirma manualmente el código y consulta la ficha. Descarga el PDF.
+5. En Catálogo busca 47635952 o CASE IH. Prueba una búsqueda inexistente.
+6. En Reconocer repuesto selecciona el escenario Sin coincidencia y ejecuta.
+
+Si el navegador bloquea archivos locales, abre la carpeta con VS Code y Live Server, o con Python instalado ejecuta en esa carpeta: python -m http.server 8000 y abre http://localhost:8000.
+
+El HTML contiene CSS, JavaScript, ilustración referencial y PDF incorporados. El reconocimiento es predefinido, no existe modelo de IA, base SQLite ni generación dinámica de fichas. El catálogo incluye un registro. No usar para mantenimiento real. Datos provenientes de la ficha académica previa, no reverificados.
+
+Las capturas corresponden a la ejecución del HTML en Chromium mediante un entorno de prueba. Se verificaron carga PNG, rechazo de PNG dañado, ambos escenarios, confirmación, búsqueda y filtro, y descarga idéntica al PDF original. El entorno bloqueó navegación file://, por lo que la prueba se hizo cargando el contenido HTML directamente en Chromium; comprobar apertura local en el equipo de presentación.
